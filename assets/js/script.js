@@ -71,7 +71,7 @@ document.addEventListener('visibilitychange',
 
 // <!-- typed js effect starts -->
 var typed = new Typed(".typing-text", {
-    strings: ["Python Developer", "AI Engineer", "Computer Vision"],
+    strings: ["Software Engineer", "AI Engineer", "Computer Vision"],
     loop: true,
     typeSpeed: 50,
     backSpeed: 25,
