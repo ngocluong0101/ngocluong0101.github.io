@@ -1,0 +1,31 @@
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Trình soạn thảo
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude Code (cấu hình riêng của từng máy)
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Tài liệu cá nhân
+myCV/
+
+# Biến môi trường và bí mật
+.env
+.env.*
+!.env.example
+
+# Log và tệp tạm
+*.log
+*.tmp
+
+# Công cụ Node/Python nếu dùng khi phát triển
+node_modules/
+__pycache__/

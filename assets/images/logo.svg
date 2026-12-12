@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <style>
+    .node { animation: pulse 3s ease-in-out infinite; }
+    .n2 { animation-delay: -1s; }
+    .n3 { animation-delay: -2s; }
+    @keyframes pulse { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .node { animation: none; } }
+  </style>
+  <defs>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#4f7dff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#4f7dff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="200" cy="200" r="196" fill="#11151c"/>
+  <circle cx="200" cy="200" r="170" fill="url(#glow)"/>
+
+  <!-- circuit traces -->
+  <g fill="none" stroke="#5585ee" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M164 128V98L136 70M200 128V48M236 128V98L264 70"/>
+    <path d="M164 272V302L136 330M200 272V352M236 272V302L264 330"/>
+    <path d="M128 164H98L70 136M128 200H48M128 236H98L70 264"/>
+    <path d="M272 164H302L330 136M272 200H352M272 236H302L330 264"/>
+  </g>
+  <g fill="#9dbbff">
+    <g class="node"><circle cx="136" cy="70" r="8"/><circle cx="352" cy="200" r="8"/><circle cx="136" cy="330" r="8"/><circle cx="70" cy="136" r="8"/></g>
+    <g class="node n2"><circle cx="200" cy="48" r="8"/><circle cx="330" cy="264" r="8"/><circle cx="70" cy="264" r="8"/><circle cx="330" cy="136" r="8"/></g>
+    <g class="node n3"><circle cx="264" cy="70" r="8"/><circle cx="264" cy="330" r="8"/><circle cx="48" cy="200" r="8"/><circle cx="200" cy="352" r="8"/></g>
+  </g>
+
+  <!-- chip with "AI" -->
+  <rect x="128" y="128" width="144" height="144" rx="30" fill="#19233a" stroke="#7aa2ff" stroke-width="5"/>
+  <path d="M157 234L183 166L209 234M167 211H199M238 166V234M227 166H249M227 234H249" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
