@@ -1,6 +1,6 @@
 # Tran Ngoc Luong · Portfolio
 
-AI Engineer / Computer Vision. Live site: <https://ngocluong0101.github.io/my-portfolio-final/>
+AI Engineer / Computer Vision. Live site: <https://ngocluong0101.github.io>
 
 ![Preview](assets/images/og.png)
 
